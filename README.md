@@ -15,4 +15,7 @@
     flutter run
 
 ## Screenshots
-Add at least 2 per app in each app's `screenshots/` folder, then link them here.
+
+### App 1: Profile Card
+![Light mode](app1_profile_card/screenshots/light.png)
+![Dark mode](app1_profile_card/screenshots/dark.png)
