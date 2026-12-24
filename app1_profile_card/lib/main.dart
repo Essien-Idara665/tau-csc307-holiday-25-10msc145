@@ -38,12 +38,12 @@ class _ProfileAppState extends State<ProfileApp> {
               section([
                 row(Icons.school, 'Department', 'Computer Science'),
                 row(Icons.stairs, 'Level', '300 Level'),
-                row(Icons.person, 'Bio', 'I enjoy building mobile apps.'),
+                row(Icons.person, 'Bio', 'Smartly working HARD.'),
               ]),
               section([
-                row(Icons.email, 'Email', 'your.email@example.com'),
-                row(Icons.phone, 'Phone', '+234 000 000 0000'),
-                row(Icons.code, 'GitHub', 'github.com/your-username'),
+                row(Icons.email, 'Email', 'essien.idara.3091@st.tau.edu.ng'),
+                row(Icons.phone, 'Phone', '+234 8106473705'),
+                row(Icons.code, 'GitHub', 'github.com/Essien-Idara665'),
               ]),
               SwitchListTile(
                 title: const Text('Dark mode'),
