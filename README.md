@@ -8,6 +8,7 @@
 |---|---|
 | app1_profile_card | Student digital ID and profile card |
 | app2_unit_converter | Unit converter and CGPA calculator |
+| app3_expense_tracker | Personal expense and budget tracker |
 
 ## Run
     cd app1_profile_card
@@ -24,3 +25,8 @@
 ### App 2: Unit Converter and CGPA
 ![Converter](app2_unit_converter/screenshots/converter.png)
 ![CGPA](app2_unit_converter/screenshots/cgpa.png)
+
+
+### App 3: Expense Tracker
+![Home](app3_expense_tracker/screenshots/home.png)
+![Add transaction](app3_expense_tracker/screenshots/add.png)
