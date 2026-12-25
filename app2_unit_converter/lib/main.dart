@@ -230,6 +230,11 @@ class _GpaTabState extends State<GpaTab> with AutomaticKeepAliveClientMixin {
             onPressed: () => setState(() => courses.remove(c)),
           ),
         ),
+      if (courses.isNotEmpty)
+        TextButton(
+          onPressed: () => setState(() => courses.clear()),
+          child: const Text('Clear all courses'),
+        ),
       Row(children: [
         previous(prevCgpa, 'Previous CGPA'),
         const SizedBox(width: 12),
