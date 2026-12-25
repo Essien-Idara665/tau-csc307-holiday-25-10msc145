@@ -117,7 +117,7 @@ class _HomeScreenState extends State<HomeScreen> {
             padding: const EdgeInsets.all(16),
             child: Column(children: [
               const Text('Balance'),
-              Text('₦${(total(true) - total(false)).toStringAsFixed(2)}',
+              Text('${total(true) < total(false) ? '-' : ''}₦${(total(true) - total(false)).abs().toStringAsFixed(2)}',
                   style: Theme.of(context).textTheme.headlineMedium),
               const SizedBox(height: 8),
               Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
