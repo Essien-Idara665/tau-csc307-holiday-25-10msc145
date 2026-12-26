@@ -104,7 +104,7 @@ class _NotesScreenState extends State<NotesScreen> {
           ? b.time.compareTo(a.time)
           : (a.pinned ? -1 : 1));
     return Scaffold(
-      appBar: AppBar(title: const Text('Notes & Tasks')),
+      appBar: AppBar(title: Text('Notes & Tasks (${notes.length})')),
       floatingActionButton: loading
           ? null
           : FloatingActionButton(onPressed: () => edit(), child: const Icon(Icons.add)),
