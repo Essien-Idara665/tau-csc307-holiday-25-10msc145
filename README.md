@@ -30,7 +30,7 @@
 
 ### App 3: Expense Tracker
 ![Home](app3_expense_tracker/screenshots/home.png)
-![Add transaction](app3_expense_tracker/screenshots/add.png)s
+![Add transaction](app3_expense_tracker/screenshots/add.png)
 
 
 ### App 4: Notes and Tasks
